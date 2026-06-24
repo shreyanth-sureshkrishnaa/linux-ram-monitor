@@ -1,6 +1,6 @@
-# System Monitor Pro
+# Linux RAM Monitor
 
-A modular, high-performance system memory monitor built for Linux.
+A simple, modular, high-performance system memory monitor built for Linux.
 
 Displays RAM Usage %, Used RAM in MB, and Total RAM in MB, every second.
 
